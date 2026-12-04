@@ -1,8 +1,6 @@
 # ScheduleAI
 ScheduleAI is an intelligent AI voice assistant designed to automate your scheduling operations. It provides a conversational interface for creating, editing, viewing, and deleting calendar events through both text and voice commands.
 
-![ScheduleAI Interface](./assests/Screenshot%202025-07-01%20173316.png)
-
 ## Objective 🚀
 The primary goal of ScheduleAI is to simplify calendar management. By integrating with Google Calendar, ScheduleAI aims to provide users with a seamless and intuitive way to:
 
